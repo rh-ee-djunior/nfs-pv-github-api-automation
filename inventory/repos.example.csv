@@ -1,0 +1,3 @@
+owner,repo,full_name,default_branch,private,archived,html_url
+rh-ee-djunior,ocp-static-nfs-pv-git-demo,rh-ee-djunior/ocp-static-nfs-pv-git-demo,main,False,False,https://github.com/rh-ee-djunior/ocp-static-nfs-pv-git-demo
+rh-ee-djunior,ocp-static-nfs-pv-git-demo-app2,rh-ee-djunior/ocp-static-nfs-pv-git-demo-app2,main,False,False,https://github.com/rh-ee-djunior/ocp-static-nfs-pv-git-demo-app2

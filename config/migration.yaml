@@ -1,0 +1,9 @@
+github_owner: rh-ee-djunior
+old_nfs: 10.0.0.10
+new_nfs: 10.0.0.20
+target_branch: main
+migration_branch: migration/change-nfs-server
+repo_name_contains: ""
+exclude_repos:
+  - nfs-pv-github-api-automation
+dry_run: true
